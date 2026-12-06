@@ -1,0 +1,6 @@
+generator,p_min_mw,p_max_mw,marginal_cost_per_mwh,no_load_cost_per_h,startup_cost,shutdown_cost,ramp_up_mw_per_h,ramp_down_mw_per_h,startup_ramp_mw,shutdown_ramp_mw,min_up_h,min_down_h,initial_on,initial_power_mw,initial_up_h,initial_down_h
+G1,100,400,22,180,12000,2500,120,140,220,220,4,3,1,180,8,0
+G2,80,300,28,130,9000,1800,100,120,180,180,3,3,1,120,6,0
+G3,50,200,35,90,5000,1000,80,100,130,130,2,2,0,0,0,10
+G4,30,120,48,45,1800,400,60,70,90,90,1,1,0,0,0,12
+G5,20,80,65,25,700,150,45,55,60,60,1,1,0,0,0,15
